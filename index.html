@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Autodrive Architect - 차세대 자율주행 소프트웨어 솔루션">
+    <title>Autodrive Architect — 자율주행의 새로운 기준</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@300;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">
+            <svg width="24" height="24" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="40" stroke="#4FD1C5" stroke-width="8"/>
+                <circle cx="50" cy="50" r="20" fill="#4FD1C5"/>
+            </svg>
+            AUTODRIVE ARCHITECT
+        </div>
+        <div class="nav-links">
+            <a href="#solutions">Solutions</a>
+            <a href="#how-it-works">How it Works</a>
+            <a href="#why-us">Why Us</a>
+            <a href="#technology">Technology</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#board">Board</a>
+            <a href="#contact" class="btn-primary">Contact Us</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg">
+            <div class="gradient-sphere"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="fade-up">Driving the<br><span class="text-gradient">Autonomous Future</span></h1>
+            <p class="fade-up delay-1">첨단 인지, 판단, 제어 알고리즘으로 완성된 모듈형 자율주행 소프트웨어 솔루션.<br>지금 귀하의 모빌리티에 가장 진보된 지능을 탑재하세요.</p>
+            <div class="hero-actions fade-up delay-2">
+                <a href="#solutions" class="btn-primary-large">솔루션 탐색</a>
+                <a href="#technology" class="btn-secondary-large">기술 스택 보기</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="solutions-section">
+        <div class="container">
+            <h2 class="section-title reveal">핵심 모듈 <span>Solutions</span></h2>
+            <div class="cards-grid">
+                <!-- Card 1 -->
+                <div class="card reveal delay-1">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#4FD1C5" stroke-width="2"><path d="M2 12h4l3-9 5 18 3-9h5"/></svg>
+                    </div>
+                    <h3>Vision & LiDAR Fusion</h3>
+                    <p>카메라와 LiDAR 데이터를 실시간으로 융합하여 3D 공간을 정밀하게 재구성하고 동적 객체를 99.9%의 정확도로 인식합니다.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="card reveal delay-2">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#4FD1C5" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2v20M2 12h20"/></svg>
+                    </div>
+                    <h3>Advanced SLAM</h3>
+                    <p>GPS 음영 지역에서도 오차 범위 1cm 이내의 초정밀 측위 기술을 제공하여 안정적인 경로 주행을 보장합니다.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="card reveal delay-3">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#4FD1C5" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+                    </div>
+                    <h3>Predictive Control (MPC)</h3>
+                    <p>강화학습 기반의 차량 제어 모델로 복잡한 도심 환경에서도 탑승자에게 최고 수준의 승차감을 제공합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works Section -->
+    <section id="how-it-works" class="how-it-works-section">
+        <div class="container">
+            <h2 class="section-title reveal">작동 방식 <span>How it Works</span></h2>
+            <div class="how-it-works-content reveal">
+                <div class="step-text">
+                    <div class="step">
+                        <div class="step-number">01</div>
+                        <div>
+                            <h3>인지 (Perception)</h3>
+                            <p>LiDAR, 레이더, 카메라로부터 수집된 데이터를 실시간으로 융합합니다.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">02</div>
+                        <div>
+                            <h3>판단 (Planning)</h3>
+                            <p>AI 코어가 주행 환경을 분석하고 최적의 안전 궤적을 밀리초 단위로 계산합니다.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">03</div>
+                        <div>
+                            <h3>제어 (Control)</h3>
+                            <p>차량의 조향, 가속, 제동 시스템에 정밀한 물리적 제어 신호를 전송합니다.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="step-image reveal delay-2">
+                    <img src="assets/how_it_works.png" alt="작동방식 다이어그램" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section (경쟁력/차별점) -->
+    <section id="why-us" class="why-us-section">
+        <div class="container">
+            <h2 class="section-title reveal">초격차 기술 <span>Why Autodrive Architect?</span></h2>
+            <div class="cards-grid reveal delay-1">
+                <div class="card compare-card">
+                    <div class="badge">차세대 트렌드 01</div>
+                    <h3>End-to-End 추론형 AI</h3>
+                    <p><strong>기존 한계:</strong> 사전에 프로그래밍된 규칙(Rule-based)에 의존하여 예외 상황 대처 미흡.</p>
+                    <p><strong>우리의 차별점:</strong> 알파마요(Alpamayo)와 같은 차세대 추론형 AI를 도입하여 처음 보는 돌발 상황(Edge Case)에서도 인간처럼 유연하게 판단하고 즉각 대처합니다.</p>
+                </div>
+                <div class="card compare-card">
+                    <div class="badge">차세대 트렌드 02</div>
+                    <h3>SDV 기반 통합 모빌리티 OS</h3>
+                    <p><strong>기존 한계:</strong> 자율주행과 차량 내 인포테인먼트, 하드웨어 제어가 분리되어 업데이트 지연.</p>
+                    <p><strong>우리의 차별점:</strong> 소프트웨어 중심 자동차(SDV) 트렌드에 완벽히 부합하는 <strong>통합 OS 플랫폼</strong>을 제공하여 OTA(무선 업데이트)로 차량을 끊임없이 진화시킵니다.</p>
+                </div>
+                <div class="card compare-card">
+                    <div class="badge">차세대 트렌드 03</div>
+                    <h3>3중 안전 센서 퓨전 (Redundancy)</h3>
+                    <p><strong>기존 한계:</strong> 비전(카메라) 기반 의존도가 높아 악천후 및 야간 환경에서 치명적 오류 발생 가능.</p>
+                    <p><strong>우리의 차별점:</strong> 고해상도 카메라, 4D 이미징 레이더, 차세대 고정형 LiDAR의 데이터를 초저지연으로 결합하여 100%에 가까운 환경 인식 신뢰성을 보장합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Visual Section -->
+    <section id="technology" class="tech-section">
+        <div class="container">
+            <div class="tech-content reveal">
+                <h2>차세대 통합 아키텍처</h2>
+                <p>로봇운영체제(ROS2)를 기반으로 구축된 마이크로서비스 아키텍처를 통해 기존 시스템과의 원활한 통합을 지원하며, 확장 가능하고 유연한 자율주행 환경을 제공합니다.</p>
+                <ul class="tech-list">
+                    <li>✓ ROS2 / C++ / Python Native 지원</li>
+                    <li>✓ 하드웨어 가속 (CUDA, TensorRT) 최적화</li>
+                    <li>✓ ISO 26262 ASIL-D 기능 안전 인증 호환</li>
+                    <li>✓ Over-the-Air (OTA) 실시간 업데이트</li>
+                </ul>
+            </div>
+            <div class="tech-visual reveal delay-2">
+                <div class="radar-scan">
+                    <div class="beam"></div>
+                    <div class="circle c1"></div>
+                    <div class="circle c2"></div>
+                    <div class="circle c3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <h2 class="section-title reveal">구매 옵션 <span>Pricing Plans</span></h2>
+            <div class="cards-grid reveal delay-1">
+                <!-- Basic Plan -->
+                <div class="card pricing-card">
+                    <h3>Basic Edition</h3>
+                    <div class="price">$99,900<span>/ 라이선스</span></div>
+                    <p class="pricing-desc">기본적인 자율주행 연구 및 프로토타입 구축을 위한 필수 모듈 패키지.</p>
+                    <ul class="pricing-features">
+                        <li>✓ 기본 Vision 기반 인지 시스템</li>
+                        <li>✓ 2D 경로 계획 및 제어 알고리즘</li>
+                        <li>✓ 주간 및 맑은 날씨 최적화</li>
+                        <li>✓ 기본 기술 지원 (이메일)</li>
+                    </ul>
+                    <a href="#contact" class="btn-secondary-large" style="width:100%; text-align:center; padding: 1rem;">도입 문의</a>
+                </div>
+                <!-- Advanced Plan -->
+                <div class="card pricing-card popular">
+                    <div class="badge">가장 인기있는 옵션</div>
+                    <h3>Advanced Edition</h3>
+                    <div class="price">$599,900<span>/ 라이선스</span></div>
+                    <p class="pricing-desc">상용차 수준의 안정성과 센서 퓨전 기술이 결합된 고도화 패키지.</p>
+                    <ul class="pricing-features">
+                        <li>✓ Vision + Radar + LiDAR 센서 퓨전</li>
+                        <li>✓ 3D 고정밀 SLAM 및 예측 제어</li>
+                        <li>✓ 야간 및 악천후 주행 지원</li>
+                        <li>✓ 24/7 전담 엔지니어 기술 지원</li>
+                    </ul>
+                    <a href="#contact" class="btn-primary-large" style="width:100%; text-align:center; padding: 1rem;">도입 문의</a>
+                </div>
+                <!-- Premium Plan -->
+                <div class="card pricing-card">
+                    <h3>Enterprise Ultimate</h3>
+                    <div class="price">$999,900<span>/ 라이선스</span></div>
+                    <p class="pricing-desc">완전 자율주행(Level 4+) 로보택시 서비스 및 대규모 상용화를 위한 풀 패키지.</p>
+                    <ul class="pricing-features">
+                        <li>✓ <strong>Advanced Edition의 모든 기능 포함</strong></li>
+                        <li>✓ End-to-End 추론형 AI 코어 (Alpamayo)</li>
+                        <li>✓ V2X 통신 모듈 및 원격 제어 인터페이스</li>
+                        <li>✓ 자사 맞춤형 커스텀 알고리즘 개발 지원</li>
+                    </ul>
+                    <a href="#contact" class="btn-secondary-large" style="width:100%; text-align:center; padding: 1rem;">도입 문의</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real-time Board Section -->
+    <section id="board" class="board-section">
+        <div class="container">
+            <h2 class="section-title reveal">실시간 문의 및 소통 <span>Notice Board</span></h2>
+            <div class="board-container reveal delay-1">
+                <div class="board-form-card">
+                    <h3>메시지 남기기</h3>
+                    <form id="board-form">
+                        <input type="text" id="board-name" placeholder="이름 (익명 가능)" required>
+                        <input type="password" id="board-password" placeholder="비밀번호 (수정/삭제용)" required>
+                        <textarea id="board-content" placeholder="자유롭게 질문이나 의견을 남겨주세요." rows="3" required></textarea>
+                        <button type="submit" class="btn-primary" id="board-submit">등록하기</button>
+                    </form>
+                </div>
+                <div class="board-list-card">
+                    <h3>최근 게시물</h3>
+                    <div id="board-messages" class="board-messages">
+                        <!-- Messages will be loaded here dynamically -->
+                        <p class="loading-text">메시지를 불러오는 중입니다...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-box reveal">
+                <h2>자율주행의 미래를 함께 설계합니다</h2>
+                <p>소프트웨어 라이선싱, 커스텀 개발 문의 및 기술 실증(PoC) 상담을 환영합니다.</p>
+                <form class="contact-form">
+                    <input type="text" placeholder="이름 / 회사명" required>
+                    <input type="email" placeholder="이메일 주소" required>
+                    <textarea placeholder="문의 내용" rows="4" required></textarea>
+                    <button type="submit" class="btn-primary">문의 남기기</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">AUTODRIVE ARCHITECT</div>
+                <p>&copy; 2026 Autodrive Architect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+    <!-- Firebase CDN -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-app.js";
+        import { getFirestore, collection, addDoc, onSnapshot, query, orderBy, serverTimestamp, doc, updateDoc, deleteDoc } from "https://www.gstatic.com/firebasejs/10.9.0/firebase-firestore.js";
+
+        // Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyBgD8_80UeagPPZuNmt7edCfTUrFhSGAlg",
+            authDomain: "vlrt-d9988.firebaseapp.com",
+            projectId: "vlrt-d9988",
+            storageBucket: "vlrt-d9988.firebasestorage.app",
+            messagingSenderId: "527875812992",
+            appId: "1:527875812992:web:d92c38750d340e0fee4065"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+
+        // Firestore Logic
+        const boardForm = document.getElementById('board-form');
+        const boardName = document.getElementById('board-name');
+        const boardPassword = document.getElementById('board-password');
+        const boardContent = document.getElementById('board-content');
+        const boardMessages = document.getElementById('board-messages');
+        const submitBtn = document.getElementById('board-submit');
+
+        // Add Message
+        boardForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const name = boardName.value.trim();
+            const password = boardPassword.value.trim();
+            const content = boardContent.value.trim();
+            
+            if (!name || !password || !content) return;
+            
+            submitBtn.textContent = '등록 중...';
+            submitBtn.disabled = true;
+
+            try {
+                await addDoc(collection(db, "messages"), {
+                    name: name,
+                    password: password,
+                    content: content,
+                    createdAt: serverTimestamp()
+                });
+                boardName.value = '';
+                boardPassword.value = '';
+                boardContent.value = '';
+            } catch (error) {
+                console.error("Error adding document: ", error);
+                alert("메시지 등록에 실패했습니다. Firebase Firestore 권한(Rules)이 읽기/쓰기를 허용하는지 확인해주세요.");
+            } finally {
+                submitBtn.textContent = '등록하기';
+                submitBtn.disabled = false;
+            }
+        });
+
+        // Load Messages in Real-time
+        const q = query(collection(db, "messages"), orderBy("createdAt", "desc"));
+        let messagesData = {}; // Store local copy for password checks
+
+        onSnapshot(q, (snapshot) => {
+            boardMessages.innerHTML = '';
+            messagesData = {};
+
+            if (snapshot.empty) {
+                boardMessages.innerHTML = '<p class="loading-text">아직 작성된 메시지가 없습니다. 첫 메시지를 남겨보세요!</p>';
+                return;
+            }
+            
+            snapshot.forEach((documentSnapshot) => {
+                const data = documentSnapshot.data();
+                const docId = documentSnapshot.id;
+                messagesData[docId] = data;
+
+                const msgDiv = document.createElement('div');
+                msgDiv.className = 'message-item';
+                
+                // Format date (handling null timestamp during local write)
+                let dateStr = '방금 전';
+                if (data.createdAt) {
+                    const date = data.createdAt.toDate();
+                    dateStr = date.toLocaleDateString() + ' ' + date.toLocaleTimeString();
+                }
+
+                msgDiv.innerHTML = `
+                    <div class="msg-header">
+                        <div>
+                            <span class="msg-name">${data.name}</span>
+                            <span class="msg-date">${dateStr}</span>
+                        </div>
+                        <div class="msg-actions">
+                            <button class="btn-action edit-btn" data-id="${docId}">수정</button>
+                            <button class="btn-action delete-btn" data-id="${docId}">삭제</button>
+                        </div>
+                    </div>
+                    <div class="msg-body">${data.content}</div>
+                `;
+                boardMessages.appendChild(msgDiv);
+            });
+        }, (error) => {
+            console.error("Error fetching messages: ", error);
+            boardMessages.innerHTML = '<p class="loading-text" style="color:#f87171;">메시지를 불러올 수 없습니다. Firestore 규칙 설정을 확인해주세요.</p>';
+        });
+
+        // Handle Edit and Delete
+        boardMessages.addEventListener('click', async (e) => {
+            if (e.target.classList.contains('edit-btn')) {
+                const docId = e.target.getAttribute('data-id');
+                const docData = messagesData[docId];
+                
+                const inputPw = prompt("게시물을 수정하려면 등록 시 입력한 비밀번호를 입력하세요:");
+                if (inputPw === null) return; // Cancelled
+                
+                if (inputPw === docData.password) {
+                    const newContent = prompt("새로운 내용을 입력하세요:", docData.content);
+                    if (newContent !== null && newContent.trim() !== "") {
+                        try {
+                            await updateDoc(doc(db, "messages", docId), {
+                                content: newContent.trim()
+                            });
+                        } catch (error) {
+                            console.error("Error updating:", error);
+                            alert("수정 실패: " + error.message);
+                        }
+                    }
+                } else {
+                    alert("비밀번호가 일치하지 않습니다.");
+                }
+            }
+            
+            if (e.target.classList.contains('delete-btn')) {
+                const docId = e.target.getAttribute('data-id');
+                const docData = messagesData[docId];
+                
+                const inputPw = prompt("게시물을 삭제하려면 등록 시 입력한 비밀번호를 입력하세요:");
+                if (inputPw === null) return;
+                
+                if (inputPw === docData.password) {
+                    if (confirm("정말 삭제하시겠습니까?")) {
+                        try {
+                            await deleteDoc(doc(db, "messages", docId));
+                        } catch (error) {
+                            console.error("Error deleting:", error);
+                            alert("삭제 실패: " + error.message);
+                        }
+                    }
+                } else {
+                    alert("비밀번호가 일치하지 않습니다.");
+                }
+            }
+        });
+    </script>
+</body>
+</html>
